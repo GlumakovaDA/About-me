@@ -14,7 +14,7 @@
 
 ---
 
-### 🛠 Навыки  
+### Навыки  
 - **Языки программирования:** Python, C/C++, Java
 - **Нотации моделирования бизнес-процессов:** BPMN, IDEF0, EPC 
 - **ML/DS-стек:** Scikit-learn, Pandas, NumPy, TensorFlow, PyTorch, Keras, OpenCV, Matplotlib  
